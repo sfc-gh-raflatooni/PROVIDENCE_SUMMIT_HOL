@@ -229,88 +229,6 @@ pre code{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospac
 .ui-q{font-size:13px;color:#1e293b;font-style:italic;padding:5px 0;border-bottom:1px solid rgba(109,40,217,.1);}
 .ui-q:last-child{border-bottom:none;}
 .sql-section-label{display:flex;align-items:center;gap:8px;margin:24px 0 12px;padding:10px 18px;background:#dbeafe;border-left:4px solid #1d4ed8;border-radius:0 8px 8px 0;font-size:13.5px;font-weight:700;color:#1d4ed8;}
-
-/* ── Getting Started Banner ── */
-.gs-banner {
-  background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
-  padding: 32px 72px 28px;
-  border-bottom: 3px solid #0ea5e9;
-}
-.gs-banner-inner { max-width: 960px; }
-.gs-eyebrow {
-  font-size: 11px; font-weight: 800; text-transform: uppercase;
-  letter-spacing: .12em; color: #7dd3fc; margin-bottom: 8px;
-}
-.gs-title {
-  font-size: 1.2rem; font-weight: 800; color: #fff; margin-bottom: 6px;
-}
-.gs-sub {
-  font-size: 13.5px; color: #94a3b8; margin-bottom: 20px; line-height: 1.6;
-}
-.gs-steps {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0 16px;
-  margin-bottom: 22px;
-  align-items: start;
-}
-.gs-step-num {
-  width: 26px; height: 26px; border-radius: 50%;
-  background: #0ea5e9; color: #fff;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 12px; font-weight: 800; flex-shrink: 0; margin-top: 2px;
-}
-.gs-step-text {
-  font-size: 14px; color: #cbd5e1; line-height: 1.6;
-  padding-bottom: 14px;
-}
-.gs-step-text strong { color: #fff; }
-.gs-step-text code {
-  background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15);
-  padding: 1px 6px; border-radius: 4px; font-family: monospace;
-  font-size: .85em; color: #7dd3fc;
-}
-.nb-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 8px;
-}
-.nb-download-btn {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 8px;
-  background: rgba(255,255,255,.07);
-  border: 1px solid rgba(255,255,255,.15);
-  border-radius: 8px;
-  padding: 9px 14px;
-  text-decoration: none;
-  color: #e2e8f0;
-  font-size: 12.5px;
-  font-weight: 600;
-  transition: background .15s, border-color .15s;
-}
-.nb-download-btn:hover {
-  background: rgba(14,165,233,.2);
-  border-color: rgba(14,165,233,.5);
-  color: #fff;
-}
-.nb-download-btn .nb-num {
-  font-size: 10px; font-weight: 800;
-  background: rgba(14,165,233,.3);
-  color: #7dd3fc; padding: 2px 7px;
-  border-radius: 10px; flex-shrink: 0;
-}
-.nb-download-btn .nb-arrow { font-size: 14px; color: #64748b; flex-shrink: 0; }
-.nb-download-btn:hover .nb-arrow { color: #7dd3fc; }
-.gs-upload-note {
-  margin-top: 18px;
-  background: rgba(14,165,233,.08);
-  border: 1px solid rgba(14,165,233,.2);
-  border-radius: 8px;
-  padding: 12px 16px;
-  font-size: 13px; color: #94a3b8; line-height: 1.65;
-}
-.gs-upload-note strong { color: #7dd3fc; }
-
 </style>
 </head>
 <body>
@@ -325,60 +243,41 @@ pre code{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospac
     <div class="lab-title">Summit FY27 HCLS HOL</div>
     <div class="lab-sub">Clinical AI Application</div>
   </div>
-  <ul class="nav-list"><li><a href="#module-01" class="nav-module" data-module="01"><span class="nav-num">01</span><span class="nav-title">HOL Setup</span><span class="nav-time">15–20 min</span></a></li><li><a href="#module-02" class="nav-module" data-module="02"><span class="nav-num">02</span><span class="nav-title">Semantic Layer</span><span class="nav-time">25–30 min</span></a></li><li><a href="#module-03" class="nav-module" data-module="03"><span class="nav-num">03</span><span class="nav-title">Cortex Agent (API)</span><span class="nav-time">25–30 min</span></a></li><li><a href="#module-04" class="nav-module" data-module="04"><span class="nav-num">04</span><span class="nav-title">CoWork</span><span class="nav-time">20–25 min</span></a></li><li><a href="#module-05" class="nav-module" data-module="05"><span class="nav-num">05</span><span class="nav-title">MCP Connectors</span><span class="nav-time">20–25 min</span></a></li><li><a href="#module-06" class="nav-module" data-module="06"><span class="nav-num">06</span><span class="nav-title">AI Security</span><span class="nav-time">15–20 min</span></a></li><li><a href="#module-07" class="nav-module" data-module="07"><span class="nav-num">07</span><span class="nav-title">CoCo</span><span class="nav-time">20–25 min</span></a></li><li><a href="#module-08" class="nav-module" data-module="08"><span class="nav-num">08</span><span class="nav-title">End-to-End Validation</span><span class="nav-time">10–15 min</span></a></li></ul>
+  <ul class="nav-list"><li><a href="#module-01" class="nav-module" data-module="01"><span class="nav-num">01</span><span class="nav-title">HOL Setup</span><span class="nav-time">15–20 min</span></a></li><li><a href="#module-02" class="nav-module" data-module="02"><span class="nav-num">02</span><span class="nav-title">Semantic Layer</span><span class="nav-time">25–30 min</span></a></li><li><a href="#module-03" class="nav-module" data-module="03"><span class="nav-num">03</span><span class="nav-title">Cortex Agent (API)</span><span class="nav-time">25–30 min</span></a></li><li><a href="#module-04" class="nav-module" data-module="04"><span class="nav-num">04</span><span class="nav-title">CoWork</span><span class="nav-time">20–25 min</span></a></li><li><a href="#module-05" class="nav-module" data-module="05"><span class="nav-num">05</span><span class="nav-title">AI Security</span><span class="nav-time">15–20 min</span></a></li><li><a href="#module-06" class="nav-module" data-module="06"><span class="nav-num">06</span><span class="nav-title">CoCo</span><span class="nav-time">20–25 min</span></a></li><li><a href="#module-07" class="nav-module" data-module="07"><span class="nav-num">07</span><span class="nav-title">End-to-End Validation</span><span class="nav-time">10–15 min</span></a></li></ul>
   <div class="sidebar-footer">
     <div>Progress</div>
     <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
-    <div id="progress-label" style="font-size:11px;color:var(--secondary)">0 of 8 modules</div>
+    <div id="progress-label" style="font-size:11px;color:var(--secondary)">0 of 7 modules</div>
   </div>
 </nav>
 <div id="main">
 
-  <!-- ── Getting Started Banner ── -->
   <div class="gs-banner">
     <div class="gs-banner-inner">
       <div class="gs-eyebrow">Before You Begin</div>
       <div class="gs-title">Getting Started — 3 steps</div>
       <div class="gs-sub">Download the notebooks below, upload them to Snowsight, then follow the lab guide from Module 01.</div>
-
       <div class="gs-steps">
         <div class="gs-step-num">1</div>
-        <div class="gs-step-text">
-          <strong>Download all 8 notebooks</strong> using the buttons below.
-          Save them to a folder on your computer.
-        </div>
+        <div class="gs-step-text"><strong>Download all 7 notebooks</strong> using the buttons below. Save them to a folder on your computer.</div>
         <div class="gs-step-num">2</div>
-        <div class="gs-step-text">
-          <strong>Upload to Snowsight:</strong> In Snowsight go to
-          <code>Projects → Notebooks → + New Notebook → Import .ipynb</code>.
-          Upload each notebook one at a time. You'll run them in order starting from 01.
-        </div>
+        <div class="gs-step-text"><strong>Upload to Snowsight:</strong> Go to <code>Projects → Notebooks → + New Notebook → Import .ipynb</code>. Upload each notebook one at a time.</div>
         <div class="gs-step-num">3</div>
-        <div class="gs-step-text">
-          <strong>Open Module 01</strong> in Snowsight and run each cell in order.
-          Keep this lab guide open alongside it.
-        </div>
+        <div class="gs-step-text"><strong>Open Module 01</strong> in Snowsight and run each cell in order. Keep this lab guide open alongside it.</div>
       </div>
-
-      <div class="nb-grid">
-        <a class="nb-download-btn" href="notebooks/Notebook_01_HOL_Setup.ipynb" download="Notebook_01_HOL_Setup.ipynb"><span class="nb-num">01</span><span style="flex:1">HOL Setup</span><span class="nb-arrow">&#x2B07;</span></a>
+      <div class="nb-grid"><a class="nb-download-btn" href="notebooks/Notebook_01_HOL_Setup.ipynb" download="Notebook_01_HOL_Setup.ipynb"><span class="nb-num">01</span><span style="flex:1">HOL Setup</span><span class="nb-arrow">&#x2B07;</span></a>
 <a class="nb-download-btn" href="notebooks/Notebook_02_Semantic_Layer.ipynb" download="Notebook_02_Semantic_Layer.ipynb"><span class="nb-num">02</span><span style="flex:1">Semantic Layer</span><span class="nb-arrow">&#x2B07;</span></a>
 <a class="nb-download-btn" href="notebooks/Notebook_03_Cortex_Agent.ipynb" download="Notebook_03_Cortex_Agent.ipynb"><span class="nb-num">03</span><span style="flex:1">Cortex Agent (API)</span><span class="nb-arrow">&#x2B07;</span></a>
 <a class="nb-download-btn" href="notebooks/Notebook_04_CoWork.ipynb" download="Notebook_04_CoWork.ipynb"><span class="nb-num">04</span><span style="flex:1">CoWork</span><span class="nb-arrow">&#x2B07;</span></a>
-<a class="nb-download-btn" href="notebooks/Notebook_05_MCP_Connectors.ipynb" download="Notebook_05_MCP_Connectors.ipynb"><span class="nb-num">05</span><span style="flex:1">MCP Connectors</span><span class="nb-arrow">&#x2B07;</span></a>
-<a class="nb-download-btn" href="notebooks/Notebook_06_AI_Security.ipynb" download="Notebook_06_AI_Security.ipynb"><span class="nb-num">06</span><span style="flex:1">AI Security</span><span class="nb-arrow">&#x2B07;</span></a>
-<a class="nb-download-btn" href="notebooks/Notebook_07_CoCo.ipynb" download="Notebook_07_CoCo.ipynb"><span class="nb-num">07</span><span style="flex:1">CoCo</span><span class="nb-arrow">&#x2B07;</span></a>
-<a class="nb-download-btn" href="notebooks/Notebook_08_Validation.ipynb" download="Notebook_08_Validation.ipynb"><span class="nb-num">08</span><span style="flex:1">End-to-End Validation</span><span class="nb-arrow">&#x2B07;</span></a>
-      </div>
-
+<a class="nb-download-btn" href="notebooks/Notebook_05_AI_Security.ipynb" download="Notebook_05_AI_Security.ipynb"><span class="nb-num">05</span><span style="flex:1">AI Security</span><span class="nb-arrow">&#x2B07;</span></a>
+<a class="nb-download-btn" href="notebooks/Notebook_06_CoCo.ipynb" download="Notebook_06_CoCo.ipynb"><span class="nb-num">06</span><span style="flex:1">CoCo</span><span class="nb-arrow">&#x2B07;</span></a>
+<a class="nb-download-btn" href="notebooks/Notebook_07_Validation.ipynb" download="Notebook_07_Validation.ipynb"><span class="nb-num">07</span><span style="flex:1">End-to-End Validation</span><span class="nb-arrow">&#x2B07;</span></a></div>
       <div class="gs-upload-note">
         <strong>Tip:</strong> You don't need to upload all notebooks at once.
-        Upload <strong>Notebook 01</strong> now and work through it.
-        Come back here to download the next notebook when you're ready to move on.
+        Upload <strong>Notebook 01</strong> now, work through it, then come back to download the next one.
       </div>
     </div>
   </div>
-
   <div class="hero">
     <div class="hero-badge">Healthcare &amp; Life Sciences HOL</div>
   <section class="scenario-overview" id="scenario">
@@ -431,13 +330,11 @@ pre code{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospac
           <div class="arch-arrow">→</div>
           <div class="arch-step" style="--arc:#f59e0b"><div class="arch-num">04</div><div class="arch-label">CoWork<br>Chat UI</div></div>
           <div class="arch-arrow">→</div>
-          <div class="arch-step" style="--arc:#ef4444"><div class="arch-num">05</div><div class="arch-label">MCP<br>Connectors</div></div>
+          <div class="arch-step" style="--arc:#6366f1"><div class="arch-num">05</div><div class="arch-label">AI Security<br>&amp; PHI</div></div>
           <div class="arch-arrow">→</div>
-          <div class="arch-step" style="--arc:#6366f1"><div class="arch-num">06</div><div class="arch-label">AI Security<br>&amp; PHI</div></div>
+          <div class="arch-step" style="--arc:#ec4899"><div class="arch-num">06</div><div class="arch-label">CoCo<br>Optimization</div></div>
           <div class="arch-arrow">→</div>
-          <div class="arch-step" style="--arc:#ec4899"><div class="arch-num">07</div><div class="arch-label">CoCo<br>Optimization</div></div>
-          <div class="arch-arrow">→</div>
-          <div class="arch-step" style="--arc:#14b8a6"><div class="arch-num">08</div><div class="arch-label">End-to-End<br>Validation</div></div>
+          <div class="arch-step" style="--arc:#14b8a6"><div class="arch-num">07</div><div class="arch-label">End-to-End<br>Validation</div></div>
         </div>
       </div>
       <div class="scenario-question">
@@ -1006,10 +903,9 @@ ORDER BY OBJECT_NAME;</code></pre></div></div>
     → Semantic Layer (Module 02)
         → Cortex Agent API (Module 03)
             → CoWork (Module 04)
-                → MCP Connectors (Module 05)
-                    → AI Security (Module 06)
-                        → CoCo (Module 07)
-                            → End-to-End Validation (Module 08)
+                → AI Security (Module 05)
+                    → CoCo (Module 06)
+                        → End-to-End Validation (Module 07)
 
 Optional: Postgres + ADT Feed (Module 09)</code></pre></div>
 <hr>
@@ -1666,83 +1562,13 @@ $$;
 
 SELECT &#x27;CASCADE_AGENT created successfully&#x27; AS STATUS;</code></pre></div></div>
 <div class="cell-md"><h3 id="step-3-grant-access-to-the-agent">Step 3: Grant Access to the Agent</h3>
-<div class="callout-snowsight">📌 <strong>Snowsight UI:</strong> After running the next cell, go to <strong>AI &amp; ML → Cortex AI → Agents</strong> to see CASCADE_AGENT. Click on it to access the <strong>Test</strong> tab, <strong>Monitoring</strong> tab for execution traces, and <strong>MCP Connectors</strong> tab.</div></div>
+<div class="callout-snowsight">📌 <strong>Snowsight UI:</strong> After running the next cell, go to <strong>AI &amp; ML → Cortex AI → Agents</strong> to see CASCADE_AGENT. Click on it to access the <strong>Test</strong> tab, <strong>Monitoring</strong> tab for execution traces, and tab.</div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">2 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-472785">Copy</button></div></div><pre id="cc-472785"><code class="lang-sql">GRANT USAGE ON AGENT CASCADE_HOL.AGENTS.CASCADE_AGENT TO ROLE CASCADE_ADMIN;
 SELECT &#x27;Agent access granted&#x27; AS STATUS;</code></pre></div></div>
 <div class="cell-md"><h4 id="sql-vs-ui-two-ways-to-test">SQL vs. UI: Two Ways to Test</h4>
 <p>You can test the agent via <strong>SQL</strong> (using <code>DATA_AGENT_RUN</code>) or via the <strong>Agent Admin UI</strong>:</p>
 <ol><li>Go to <strong>AI &amp; ML → Cortex AI → Agents → CASCADE_AGENT</strong></li><li>Click the <strong>Test</strong> tab (right side of the agent page)</li><li>Type your question in the chat box and hit enter</li></ol>
 <p>The UI is faster for iterative testing — no JSON formatting, instant responses in a chat interface.</p></div>
-<div class="cell-md" style="padding:0 48px 0;"><div class="path-chooser">
-  <div class="path-chooser-header">
-    <span class="path-chooser-title">&#x1F500; Choose how to test the agent</span>
-    <span class="path-chooser-subtitle">Both paths run the same CASCADE_AGENT &mdash; pick whichever suits you. The UI is recommended for a first run.</span>
-  </div>
-  <div class="path-options">
-    <div class="path-option path-option-notebook">
-      <div class="path-badge badge-a">Option A</div>
-      <div class="path-title">SQL in this Notebook</div>
-      <div class="path-desc">Run <code>DATA_AGENT_RUN</code> cells below. Good for seeing raw JSON responses and validating the API programmatically.</div>
-      <div class="path-cta cta-blue">&#x2193; Skip to SQL cells below</div>
-    </div>
-    <div class="path-option path-option-ui">
-      <div class="path-badge badge-b">Option B &mdash; Recommended</div>
-      <div class="path-title">Snowsight Agent Test Tab</div>
-      <div class="path-desc">Chat interface with visible reasoning steps, generated SQL, and formatted answers &mdash; no JSON parsing needed.</div>
-      <ul class="ui-steps">
-        <li><span class="step-num">1</span><span>In Snowsight, go to <strong>AI &amp; ML &rarr; Cortex AI &rarr; Agents</strong></span></li>
-        <li><span class="step-num">2</span><span>Click <strong>CASCADE_AGENT</strong> in the list to open the agent page</span></li>
-        <li><span class="step-num">3</span><span>Click the <strong>Test</strong> tab on the right side of the page</span></li>
-        <li><span class="step-num">4</span><span>Type a question and press <strong>Enter</strong> &mdash; no SQL required</span></li>
-        <li><span class="step-num">5</span><span>Expand the <strong>thinking steps</strong> panel to see which tools were called, what SQL was generated, and how the answer was formed</span></li>
-        <li><span class="step-num">6</span><span>Try each question below, then continue to Module 04</span></li>
-      </ul>
-      <div class="ui-q-box">
-        <div class="ui-q-label">Questions to try in the Test tab</div>
-        <div class="ui-q">&#x201C;Which patients have been readmitted within 30 days, and what are their risk scores?&#x201D;</div>
-        <div class="ui-q">&#x201C;What is the 30-day readmission rate at each facility? Show me as a chart.&#x201D;</div>
-        <div class="ui-q">&#x201C;What does our clinical protocol say about preventing heart failure readmissions?&#x201D;</div>
-        <div class="ui-q">&#x201C;Which patients have had readmissions and what do our protocols say about reducing readmission risk for heart failure patients? Should we flag any care gaps?&#x201D;</div>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="sql-section-label">&#x1F4BB; Option A &mdash; SQL Tests (skip if using the Snowsight Test tab)</div></div>
-<div class="cell-md" style="padding:0 48px 0;"><div class="path-chooser">
-  <div class="path-chooser-header">
-    <span class="path-chooser-title">&#x1F500; Choose how to test the agent</span>
-    <span class="path-chooser-subtitle">Both paths run the same CASCADE_AGENT &mdash; pick whichever suits you. The UI is recommended for a first run.</span>
-  </div>
-  <div class="path-options">
-    <div class="path-option path-option-notebook">
-      <div class="path-badge badge-a">Option A</div>
-      <div class="path-title">SQL in this Notebook</div>
-      <div class="path-desc">Run <code>DATA_AGENT_RUN</code> cells below. Good for seeing raw JSON responses and validating the API programmatically.</div>
-      <div class="path-cta cta-blue">&#x2193; Skip to SQL cells below</div>
-    </div>
-    <div class="path-option path-option-ui">
-      <div class="path-badge badge-b">Option B &mdash; Recommended</div>
-      <div class="path-title">Snowsight Agent Test Tab</div>
-      <div class="path-desc">Chat interface with visible reasoning steps, generated SQL, and formatted answers &mdash; no JSON parsing needed.</div>
-      <ul class="ui-steps">
-        <li><span class="step-num">1</span><span>In Snowsight, go to <strong>AI &amp; ML &rarr; Cortex AI &rarr; Agents</strong></span></li>
-        <li><span class="step-num">2</span><span>Click <strong>CASCADE_AGENT</strong> in the list to open the agent page</span></li>
-        <li><span class="step-num">3</span><span>Click the <strong>Test</strong> tab on the right side of the page</span></li>
-        <li><span class="step-num">4</span><span>Type a question and press <strong>Enter</strong> &mdash; no SQL required</span></li>
-        <li><span class="step-num">5</span><span>Expand the <strong>thinking steps</strong> panel to see which tools were called, what SQL was generated, and how the answer was formed</span></li>
-        <li><span class="step-num">6</span><span>Try each question below, then continue to Module 04</span></li>
-      </ul>
-      <div class="ui-q-box">
-        <div class="ui-q-label">Questions to try in the Test tab</div>
-        <div class="ui-q">&#x201C;Which patients have been readmitted within 30 days, and what are their risk scores?&#x201D;</div>
-        <div class="ui-q">&#x201C;What is the 30-day readmission rate at each facility? Show me as a chart.&#x201D;</div>
-        <div class="ui-q">&#x201C;What does our clinical protocol say about preventing heart failure readmissions?&#x201D;</div>
-        <div class="ui-q">&#x201C;Which patients have had readmissions and what do our protocols say about reducing readmission risk for heart failure patients? Should we flag any care gaps?&#x201D;</div>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="sql-section-label">&#x1F4BB; Option A &mdash; SQL Tests (skip if using the Snowsight Test tab)</div></div>
 <div class="cell-md"><h3 id="step-4-test-the-agent--structured-data-cortex-analyst">Step 4: Test the Agent — Structured Data (Cortex Analyst)</h3>
 <h4 id="ask-questions-that-require-sql-generation-from-the-semantic-view">Ask questions that require SQL generation from the semantic view</h4></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">7 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-387623">Copy</button></div></div><pre id="cc-387623"><code class="lang-sql">-- Test 1: Structured data (Cortex Analyst)
@@ -1825,7 +1651,7 @@ SELECT COUNT(*) AS ROWS_INSERTED FROM CASCADE_HOL.AGENTS.CASCADE_EVAL_DATASET;</
 <ol><li>🛠️ Deploys CASCADE_AGENT as a <strong>CoWork</strong> experience for clinical teams</li><li>🛠️ Creates a <strong>CoWork-only role</strong> for non-technical users (clinical administrators, compliance officers)</li><li>🛠️ Shows how to <strong>share</strong> the agent without granting database access</li><li>🛠️ Customizes the agent display for clinical branding</li><li>🔹 Compares the developer (API) vs. clinical user (CoWork chat) experience</li></ol>
 <hr>
 <h4 id="what-is-cowork">What is CoWork?</h4>
-<div class="table-wrap"><table><thead><tr><th>Aspect</th><th>Cortex Agent (Module 03)</th><th>CoWork (this module)</th></tr></thead><tbody><tr><td>Who uses it</td><td>Developers embed it in apps</td><td>Clinical staff open it in Snowsight</td></tr><tr><td>How to access</td><td>SQL function or REST API</td><td>Chat UI in Snowsight</td></tr><tr><td>SQL visibility</td><td>Caller sees generated SQL</td><td>Clinical user sees answers only</td></tr><tr><td>Sharing</td><td>Grant USAGE on agent object</td><td>Share via link or assign CoWork-only access</td></tr><tr><td>MCP connectors</td><td>Not applicable (API-only)</td><td>Users can connect to Jira, Confluence</td></tr><tr><td>Conversation</td><td>Managed via thread IDs in code</td><td>Built-in chat history in UI</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Aspect</th><th>Cortex Agent (Module 03)</th><th>CoWork (this module)</th></tr></thead><tbody><tr><td>Who uses it</td><td>Developers embed it in apps</td><td>Clinical staff open it in Snowsight</td></tr><tr><td>How to access</td><td>SQL function or REST API</td><td>Chat UI in Snowsight</td></tr><tr><td>SQL visibility</td><td>Caller sees generated SQL</td><td>Clinical user sees answers only</td></tr><tr><td>Sharing</td><td>Grant USAGE on agent object</td><td>Share via link or assign CoWork-only access</td></tr><tr><td>Conversation</td><td>Managed via thread IDs in code</td><td>Built-in chat history in UI</td></tr></tbody></table></div>
 <div class="callout-note"><strong>Documentation:</strong> <a href="https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-intelligence" target="_blank" rel="noopener">CoWork</a><br></div>
 <hr>
 <h4 id="estimated-time-2025-minutes">Estimated Time: <strong>20–25 minutes</strong></h4>
@@ -1868,7 +1694,7 @@ GRANT ROLE CASCADE_COWORK_USER TO ROLE ACCOUNTADMIN;
 
 SELECT &#x27;CASCADE_COWORK_USER role created with full production-grade grants&#x27; AS STATUS;</code></pre></div></div>
 <div class="cell-md"><h4 id="what-cascade_cowork_user-can-do">What CASCADE_COWORK_USER Can Do:</h4>
-<ul><li>Chat with CASCADE_AGENT via CoWork</li><li>See natural language answers about patients, readmissions, quality metrics</li><li>Use MCP connectors (Module 05)</li></ul>
+<ul><li>Chat with CASCADE_AGENT via CoWork</li><li>See natural language answers about patients, readmissions, quality metrics</li></ul>
 <h4 id="what-cascade_cowork_user-cannot-do">What CASCADE_COWORK_USER Cannot Do:</h4>
 <ul><li>Run SQL queries directly</li><li>Access raw patient tables outside the grants above</li><li>See the generated SQL behind answers</li><li>Modify the agent configuration</li></ul></div>
 <div class="cell-md"><h3 id="step-3--test-as-the-cowork-only-role">Step 3: 🛠️ Test as the CoWork-Only Role</h3>
@@ -1925,155 +1751,12 @@ LIMIT 20;</code></pre></div></div>
 <ol><li><strong>The semantic view is the single source of truth.</strong> Both the API and CoWork rely on the same verified queries and metric definitions.</li></ol>
 <hr>
 <h4 id="next-steps">Next Steps:</h4>
-<p>Continue to <strong>Module 05: MCP Connectors</strong> — Connect the agent to external enterprise systems so it can take action, not just answer questions.</p></div>
+<p>Continue to <strong>Module 05: AI Security &amp; Governance</strong> — Configure RBAC, guardrails, PHI redaction, and cost controls.</p></div>
 </section>
 <section class="module" id="module-05" data-module="05">
-<div class="module-header"><div class="module-badge">Module 05</div><h2>MCP Connectors</h2><div class="module-meta"><span class="timing-badge">⏱ 20–25 min</span></div></div>
-<div class="cell-md"><h2 id="summit-fy27-hol--mcp-connectors-in-cortex-agents">Summit FY27 HOL — MCP Connectors in Cortex Agents</h2>
-<h3 id="module-05-connect-your-agent-to-enterprise-systems">Module 05: Connect Your Agent to Enterprise Systems</h3>
-<p><em>Icons used throughout this lab: 🛠️ Action  📌 Note  🔹 Info</em></p>
-<hr>
-<h4 id="what-this-module-does">What This Module Does:</h4>
-<ol><li>🔹 Explains what <strong>MCP (Model Context Protocol)</strong> is and why it matters for healthcare workflows</li><li>🛠️ Connects CASCADE_AGENT to <strong>Atlassian (Jira/Confluence)</strong> — works on any Snowflake account</li><li>🛠️ Shows how to add the connector to the agent and authenticate</li><li>🛠️ Demonstrates the agent <strong>taking action</strong> — creating quality improvement tickets, searching clinical protocols</li><li>📌 (Optional) Provides full setup instructions for Google Workspace and Slack</li></ol>
-<hr>
-<h4 id="what-is-mcp">What is MCP?</h4>
-<ul><li>Create a Jira ticket when it finds a care gap or quality issue</li><li>Search Confluence for the latest clinical protocol updates</li><li>Post an alert to Slack when a patient&#x27;s readmission risk threshold is exceeded</li><li>Document findings in a Confluence page for quality committee review</li></ul>
-<hr>
-<h4 id="estimated-time-2025-minutes">Estimated Time: <strong>20–25 minutes</strong></h4>
-<h4 id="prerequisites">Prerequisites:</h4>
-<ul><li>Module 04 complete (CASCADE_AGENT accessible in CoWork)</li><li>Atlassian account (free tier works)</li></ul></div>
-<div class="cell-md"><h4 id="available-mcp-connectors">🔹 Available MCP Connectors:</h4>
-<div class="table-wrap"><table><thead><tr><th>Connector</th><th>Auth Type</th><th>Setup</th><th>Notes</th></tr></thead><tbody><tr><td><strong>Atlassian</strong> (Jira/Confluence)</td><td>Dynamic Client Registration</td><td>Easiest — no manual OAuth app</td><td>Works on any account</td></tr><tr><td><strong>GitHub</strong></td><td>Standard OAuth</td><td>Create GitHub App</td><td>Works on any account</td></tr><tr><td><strong>Glean</strong></td><td>Dynamic Client Registration</td><td>Copy server URL</td><td>Works on any account</td></tr><tr><td><strong>Salesforce</strong></td><td>Standard OAuth</td><td>Create Connected App</td><td>Works on any account</td></tr><tr><td><strong>Gmail</strong></td><td>Standard OAuth</td><td>Create Google Cloud OAuth app</td><td>Requires personal Google account for demo</td></tr><tr><td><strong>Google Drive</strong></td><td>Standard OAuth</td><td>Same Google Cloud app</td><td>Requires personal Google account for demo</td></tr><tr><td><strong>Slack</strong></td><td>Standard OAuth</td><td>Create Slack app</td><td>Requires personal Slack workspace for demo</td></tr><tr><td><strong>Custom</strong></td><td>OAuth2 (manual)</td><td>Any MCP endpoint</td><td>Flexible</td></tr></tbody></table></div></div>
-<div class="cell-md"><h3 id="step-1-set-context">Step 1: Set Context</h3></div>
-<div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">5 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-870473">Copy</button></div></div><pre id="cc-870473"><code class="lang-sql">USE ROLE CASCADE_ADMIN;
-USE DATABASE CASCADE_HOL;
-USE SCHEMA AGENTS;
-USE WAREHOUSE CASCADE_WH;
-SELECT &#x27;Context set&#x27; AS STATUS;</code></pre></div></div>
-<div class="cell-md"><h3 id="step-2--create-the-atlassian-mcp-connector">Step 2: 🛠️ Create the Atlassian MCP Connector</h3>
-<div class="table-wrap"><table><thead><tr><th>#</th><th>Object</th><th>What It Does</th></tr></thead><tbody><tr><td>1</td><td><strong>API Integration</strong></td><td>Stores OAuth configuration (how to authenticate with Atlassian)</td></tr><tr><td>2</td><td><strong>External MCP Server</strong></td><td>References the integration + Atlassian&#x27;s MCP endpoint URL</td></tr><tr><td>3</td><td><strong>GRANT</strong></td><td>Gives CASCADE_ADMIN permission to use the MCP server</td></tr></tbody></table></div>
-<p>Atlassian uses <strong>Dynamic Client Registration (DCR)</strong> — Snowflake handles OAuth app registration automatically.</p></div>
-<div class="cell-code"><div class="code-block collapsed"><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview">USE ROLE ACCOUNTADMIN;</span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Expand"><span class="toggle-icon">&#x25B6;</span><span class="toggle-label">27 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-372622">Copy</button></div></div><pre id="cc-372622"><code class="lang-sql">USE ROLE ACCOUNTADMIN;
-
--- Step 1: Create API Integration for Atlassian
-CREATE OR REPLACE API INTEGRATION cascade_atlassian_integration
-  API_PROVIDER          = external_mcp
-  API_ALLOWED_PREFIXES  = (&#x27;https://mcp.atlassian.com&#x27;)
-  API_USER_AUTHENTICATION = (
-    TYPE              = OAUTH2
-    OAUTH_GRANT_TYPE  = OAUTH_AUTHORIZATION_CODE
-    OAUTH_RESOURCE_URL = &#x27;https://mcp.atlassian.com/v1/mcp&#x27;
-    OAUTH_SCOPES      = (&#x27;read:jira-work&#x27;, &#x27;write:jira-work&#x27;, &#x27;read:confluence-content.all&#x27;,
-                         &#x27;write:confluence-content&#x27;, &#x27;offline_access&#x27;)
-  )
-  ENABLED = TRUE
-  COMMENT = &#x27;Cascade Health Atlassian MCP integration — Jira quality tickets + Confluence protocols&#x27;;
-
--- Step 2: Create External MCP Server
-CREATE OR REPLACE EXTERNAL MCP SERVER CASCADE_HOL.AGENTS.CASCADE_ATLASSIAN_MCP
-  API_INTEGRATION = cascade_atlassian_integration
-  URL = &#x27;https://mcp.atlassian.com/v1/mcp&#x27;
-  COMMENT = &#x27;Atlassian MCP for Cascade Health — create quality tickets, search protocols&#x27;;
-
--- Step 3: Grant access
-GRANT USAGE ON INTEGRATION cascade_atlassian_integration TO ROLE CASCADE_ADMIN;
-GRANT USAGE ON EXTERNAL MCP SERVER CASCADE_HOL.AGENTS.CASCADE_ATLASSIAN_MCP TO ROLE CASCADE_ADMIN;
-
-SELECT &#x27;Atlassian MCP connector created&#x27; AS STATUS;</code></pre></div></div>
-<div class="cell-md"><h3 id="step-3--add-the-mcp-connector-to-the-agent">Step 3: 🛠️ Add the MCP Connector to the Agent</h3>
-<div class="callout-note"><strong>Important:</strong> <code>ALTER AGENT MODIFY LIVE VERSION SET SPECIFICATION</code> <strong>replaces</strong> the entire spec. You must include all existing tools + the new <code>mcp_servers</code> block.</div></div>
-<div class="cell-code"><div class="code-block collapsed"><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview">ALTER AGENT CASCADE_HOL.AGENTS.CASCADE_AGENT</span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Expand"><span class="toggle-icon">&#x25B6;</span><span class="toggle-label">68 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-410090">Copy</button></div></div><pre id="cc-410090"><code class="lang-sql">ALTER AGENT CASCADE_HOL.AGENTS.CASCADE_AGENT
-MODIFY LIVE VERSION SET SPECIFICATION $$
-models:
-  orchestration: auto
-
-orchestration:
-  budget:
-    seconds: 60
-    tokens: 16000
-
-instructions:
-  response: |
-    You are Cascade Health Clinical Intelligence, an AI assistant for Cascade Health System.
-
-    Guidelines:
-    - Always specify the facility when reporting quality metrics.
-    - Use standard clinical terminology (LOS, HCAHPS, DRG, ICD-10, CPT).
-    - When citing patient-specific data, remind users of PHI governance controls.
-    - For readmission risk, always include CASCADE Risk Score: 1-4 Low, 4-7 Moderate, 7-10 High.
-    - When Confluence protocols exist, cite them explicitly with document title.
-
-  orchestration: |
-    - For quantitative clinical questions (readmissions, LOS, costs, quality metrics):
-      use the cascade_analytics tool.
-    - For clinical protocol and guideline questions: use the cascade_clinical_docs tool.
-    - For creating Jira tickets, searching Confluence, or documenting findings:
-      use the Atlassian MCP tools.
-    - For complex questions requiring data + context + action: use all relevant tools in sequence.
-    - For care gaps or quality issues, offer to create a Jira ticket if the user wants to track it.
-
-  sample_questions:
-    - question: &quot;Which patients have the highest readmission risk right now?&quot;
-    - question: &quot;What does our protocol say about preventing heart failure readmissions?&quot;
-    - question: &quot;Find any quality issues and create a Jira ticket to track them&quot;
-    - question: &quot;Search Confluence for our sepsis early recognition guidelines&quot;
-
-tools:
-  - tool_spec:
-      type: &quot;cortex_analyst_text_to_sql&quot;
-      name: &quot;cascade_analytics&quot;
-      description: &quot;Query structured clinical data including patients, encounters, procedures, and quality metrics.&quot;
-  - tool_spec:
-      type: &quot;cortex_search&quot;
-      name: &quot;cascade_clinical_docs&quot;
-      description: &quot;Search through clinical protocols, care guidelines, quality improvement plans, and care gap reports.&quot;
-  - tool_spec:
-      type: &quot;data_to_chart&quot;
-      name: &quot;data_to_chart&quot;
-      description: &quot;Generate visualizations from query results.&quot;
-  - tool_spec:
-      type: &quot;mcp&quot;
-      name: &quot;cascade_atlassian&quot;
-      description: &quot;Connect to Atlassian Jira and Confluence to create quality improvement tickets, search clinical documentation, and log findings.&quot;
-
-tool_resources:
-  cascade_analytics:
-    semantic_view: &quot;CASCADE_HOL.SEMANTIC.CASCADE_CLINICAL_SV&quot;
-    execution_environment:
-      type: warehouse
-      warehouse: &quot;CASCADE_WH&quot;
-  cascade_clinical_docs:
-    name: &quot;CASCADE_HOL.AGENTS.CASCADE_CLINICAL_SEARCH&quot;
-    max_results: &quot;5&quot;
-  cascade_atlassian:
-    mcp_server: &quot;CASCADE_HOL.AGENTS.CASCADE_ATLASSIAN_MCP&quot;
-$$;
-
-SELECT &#x27;MCP connector added to CASCADE_AGENT&#x27; AS STATUS;</code></pre></div></div>
-<div class="cell-md"><h3 id="step-4--authenticate-and-test">Step 4: 🛠️ Authenticate and Test</h3>
-<ol><li>Go to <strong>AI &amp; ML → Cortex AI → Agents → CASCADE_AGENT → MCP Connectors</strong></li><li>Click <strong>Connect</strong> next to Atlassian (Jira &amp; Confluence)</li><li>Sign in with your <strong>Atlassian account</strong> to authorize access</li><li>Verify that <strong>Jira</strong> and <strong>Confluence</strong> access is authorized → Click <strong>Approve</strong></li></ol>
-<div class="callout-note"><em>&quot;Are there any patients with a readmission risk above 8 who haven&#x27;t had a follow-up? If there are, create a Jira ticket to track a quality review.&quot;</em><br></div>
-<p>The agent will:</p>
-<ol><li>Query PATIENTS for high-risk patients without recent follow-up (Cortex Analyst)</li><li>Create a Jira issue with the patient list and care gap summary (Atlassian MCP)</li></ol>
-<ul><li>&quot;Search Confluence for our heart failure readmission prevention protocol&quot;</li><li>&quot;Create a Jira ticket titled &#x27;Review readmission rate at Providence Medical Center — above 14%&#x27; with priority High&quot;</li><li>&quot;What Jira tickets are assigned to me?&quot; </li></ul></div>
-<div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">2 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-928463">Copy</button></div></div><pre id="cc-928463"><code class="lang-sql">USE ROLE CASCADE_ADMIN;
-SHOW EXTERNAL MCP SERVERS IN SCHEMA CASCADE_HOL.AGENTS;</code></pre></div></div>
-<div class="cell-md"><h3 id="step-5--security-and-governance">Step 5: 🔹 Security and Governance</h3>
-<div class="table-wrap"><table><thead><tr><th>Concern</th><th>How Snowflake Handles It</th></tr></thead><tbody><tr><td>Who can connect?</td><td>USAGE privilege on the MCP server object — RBAC controlled</td></tr><tr><td>What data leaves Snowflake?</td><td>Only the agent&#x27;s tool call request (e.g., &quot;create ticket with title X&quot;) — not raw patient data</td></tr><tr><td>How are credentials stored?</td><td>OAuth tokens managed by Snowflake, per-user, auto-rotating</td></tr><tr><td>Audit trail?</td><td>All MCP tool calls logged in Account Usage</td></tr><tr><td>Disable access?</td><td><code>ALTER API INTEGRATION ... SET ENABLED = FALSE</code> — instantly revokes all tokens</td></tr></tbody></table></div>
-<p>📌 <strong>HIPAA Note:</strong> MCP tool calls send only the structured tool request — not raw PHI from your tables. The agent decides what to include in a Jira ticket title or description; raw table data does not transfer to Atlassian.</p></div>
-<div class="cell-md"><h3 id="module-05-complete">✅ Module 05 Complete!</h3>
-<h4 id="key-takeaways">Key Takeaways:</h4>
-<ol><li><strong>MCP transforms agents from answering machines into action-takers.</strong> The agent doesn&#x27;t just find care gaps — it creates the Jira ticket to track them.</li></ol>
-<ol><li><strong>Governance is preserved.</strong> Per-user OAuth means each clinical staff member&#x27;s Atlassian identity is used — no shared credentials, full audit trail.</li></ol>
-<ol><li><strong>PHI stays in Snowflake.</strong> Only the structured tool call (ticket title, summary) goes to Atlassian — not raw patient data.</li></ol>
-<hr>
-<h4 id="next-steps">Next Steps:</h4>
-<p>Continue to <strong>Module 06: AI Security &amp; Governance</strong> — Configure RBAC, guardrails, PHI redaction, and cost controls.</p></div>
-</section>
-<section class="module" id="module-06" data-module="06">
-<div class="module-header"><div class="module-badge">Module 06</div><h2>AI Security</h2><div class="module-meta"><span class="timing-badge">⏱ 15–20 min</span></div></div>
+<div class="module-header"><div class="module-badge">Module 05</div><h2>AI Security</h2><div class="module-meta"><span class="timing-badge">⏱ 15–20 min</span></div></div>
 <div class="cell-md"><h2 id="summit-fy27-hol--ai-security--governance">Summit FY27 HOL — AI Security &amp; Governance</h2>
-<h3 id="module-06-rbac-cost-controls-guardrails-and-phi-redaction">Module 06: RBAC, Cost Controls, Guardrails, and PHI Redaction</h3>
+<h3 id="module-05-rbac-cost-controls-guardrails-and-phi-redaction">Module 05: RBAC, Cost Controls, Guardrails, and PHI Redaction</h3>
 <p><em>Icons used throughout this lab: 🛠️ Action  📌 Note  🔹 Info</em></p>
 <hr>
 <h4 id="what-this-module-does">What This Module Does:</h4>
@@ -2208,7 +1891,7 @@ ALTER TABLE CASCADE_HOL.ANALYTICS.PATIENTS
   MODIFY COLUMN LAST_NAME  SET MASKING POLICY CASCADE_HOL.ANALYTICS.patient_name_redact_policy;
 
 SELECT &#x27;PHI masking policies applied to PATIENTS table&#x27; AS STATUS;</code></pre></div></div>
-<div class="cell-md"><h3 id="module-06-complete">✅ Module 06 Complete!</h3>
+<div class="cell-md"><h3 id="module-05-complete">✅ Module 05 Complete!</h3>
 <h4 id="you-now-understand">You now understand:</h4>
 <ul><li>How <strong>RBAC</strong> controls agent data access (agent inherits caller&#x27;s role)</li><li>How to set <strong>credit budgets</strong> for AI cost control</li><li>How <strong>Cortex AI Guardrails</strong> protect against prompt injection and jailbreaks</li><li>The <strong>trust boundary</strong> — patient data at rest never leaves Snowflake</li><li>How the <strong>audit trail</strong> captures all agent interactions</li><li>How <strong>AI_REDACT</strong> masks PHI at the data layer</li></ul>
 <hr>
@@ -2220,10 +1903,10 @@ SELECT &#x27;PHI masking policies applied to PATIENTS table&#x27; AS STATUS;</co
 <h4 id="next-steps">Next Steps:</h4>
 <p>Continue to <strong>Module 07: CoCo</strong> — Debug agent-generated SQL, validate edge cases, and build a clinical AI function.</p></div>
 </section>
-<section class="module" id="module-07" data-module="07">
-<div class="module-header"><div class="module-badge">Module 07</div><h2>CoCo</h2><div class="module-meta"><span class="timing-badge">⏱ 20–25 min</span></div></div>
+<section class="module" id="module-06" data-module="06">
+<div class="module-header"><div class="module-badge">Module 06</div><h2>CoCo</h2><div class="module-meta"><span class="timing-badge">⏱ 20–25 min</span></div></div>
 <div class="cell-md"><h2 id="summit-fy27-hol--coco">Summit FY27 HOL — CoCo</h2>
-<h3 id="module-07-debug-queries-validate-agent-behavior-and-optimize">Module 07: Debug Queries, Validate Agent Behavior, and Optimize</h3>
+<h3 id="module-06-debug-queries-validate-agent-behavior-and-optimize">Module 06: Debug Queries, Validate Agent Behavior, and Optimize</h3>
 <p><em>Icons used throughout this lab: 🛠️ Action  📌 Note  🔹 Info</em></p>
 <hr>
 <h4 id="what-this-module-does">What This Module Does:</h4>
@@ -2334,7 +2017,7 @@ SELECT
 FROM CASCADE_HOL.ANALYTICS.CLINICAL_NOTES
 WHERE CONTENT IS NOT NULL;</code></pre></div>
 <p>The function can be called in any SQL context — SELECT, INSERT, Dynamic Table, Scheduled Task.</p></div>
-<div class="cell-md"><h3 id="module-07-complete">✅ Module 07 Complete!</h3>
+<div class="cell-md"><h3 id="module-06-complete">✅ Module 06 Complete!</h3>
 <h4 id="key-takeaways">Key Takeaways:</h4>
 <ol><li><strong>CoCo is the builder&#x27;s tool; the agent is the clinical user&#x27;s tool.</strong> CoCo helps you build and maintain better agents.</li></ol>
 <ol><li><strong>Query optimization matters in healthcare.</strong> EHR datasets have millions of records — agent-generated correlated subqueries can be extremely costly.</li></ol>
@@ -2343,10 +2026,10 @@ WHERE CONTENT IS NOT NULL;</code></pre></div>
 <h4 id="next-steps">Next Steps:</h4>
 <p>Continue to <strong>Module 08: End-to-End Validation</strong> — Run the full scenario test to confirm the pipeline is working end-to-end.</p></div>
 </section>
-<section class="module" id="module-08" data-module="08">
-<div class="module-header"><div class="module-badge">Module 08</div><h2>End-to-End Validation</h2><div class="module-meta"><span class="timing-badge">⏱ 10–15 min</span></div></div>
+<section class="module" id="module-07" data-module="07">
+<div class="module-header"><div class="module-badge">Module 07</div><h2>End-to-End Validation</h2><div class="module-meta"><span class="timing-badge">⏱ 10–15 min</span></div></div>
 <div class="cell-md"><h2 id="summit-fy27-hol--end-to-end-validation">Summit FY27 HOL — End-to-End Validation</h2>
-<h3 id="module-08-full-scenario-test--completion-check">Module 08: Full Scenario Test + Completion Check</h3>
+<h3 id="module-07-full-scenario-test--completion-check">Module 07: Full Scenario Test + Completion Check</h3>
 <p><em>Icons used throughout this lab: 🛠️ Action  📌 Note  🔹 Info</em></p>
 <hr>
 <h4 id="what-this-module-does">What This Module Does:</h4>
@@ -2365,17 +2048,18 @@ SELECT &#x27;Context set&#x27; AS STATUS;</code></pre></div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-104940">Copy</button></div></div><pre id="cc-104940"><code class="lang-sql">SHOW SEMANTIC VIEWS LIKE &#x27;CASCADE_CLINICAL_SV&#x27; IN SCHEMA CASCADE_HOL.SEMANTIC;</code></pre></div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-340857">Copy</button></div></div><pre id="cc-340857"><code class="lang-sql">SHOW CORTEX SEARCH SERVICES LIKE &#x27;CASCADE_CLINICAL_SEARCH&#x27; IN SCHEMA CASCADE_HOL.AGENTS;</code></pre></div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-297857">Copy</button></div></div><pre id="cc-297857"><code class="lang-sql">SHOW AGENTS LIKE &#x27;CASCADE_AGENT&#x27; IN SCHEMA CASCADE_HOL.AGENTS;</code></pre></div></div>
-<div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-687127">Copy</button></div></div><pre id="cc-687127"><code class="lang-sql">SHOW EXTERNAL MCP SERVERS LIKE &#x27;CASCADE_ATLASSIAN_MCP&#x27; IN SCHEMA CASCADE_HOL.AGENTS;</code></pre></div></div>
+<div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-991773">Copy</button></div></div><pre id="cc-991773"><code class="lang-sql">-- Validation complete</code></pre></div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-90148">Copy</button></div></div><pre id="cc-90148"><code class="lang-sql">SHOW FUNCTIONS LIKE &#x27;CLASSIFY_READMISSION_RISK&#x27; IN SCHEMA CASCADE_HOL.ANALYTICS;</code></pre></div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">1 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-270087">Copy</button></div></div><pre id="cc-270087"><code class="lang-sql">SHOW ROLES LIKE &#x27;CASCADE_COWORK_USER&#x27;;</code></pre></div></div>
 <div class="cell-md"><h4 id="expected-results">📌 Expected Results:</h4>
-<div class="table-wrap"><table><thead><tr><th>Check</th><th>Expected Object</th></tr></thead><tbody><tr><td>Semantic View</td><td><code>CASCADE_CLINICAL_SV</code></td></tr><tr><td>Cortex Search</td><td><code>CASCADE_CLINICAL_SEARCH</code></td></tr><tr><td>Agent</td><td><code>CASCADE_AGENT</code></td></tr><tr><td>MCP Server</td><td><code>CASCADE_ATLASSIAN_MCP</code></td></tr><tr><td>Custom AI Function</td><td><code>CLASSIFY_READMISSION_RISK</code></td></tr><tr><td>CoWork Role</td><td><code>CASCADE_COWORK_USER</code></td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Check</th><th>Expected Object</th></tr></thead><tbody><tr><td>Semantic View</td><td><code>CASCADE_CLINICAL_SV</code></td></tr><tr><td>Cortex Search</td><td><code>CASCADE_CLINICAL_SEARCH</code></td></tr><tr><td>Agent</td><td><code>CASCADE_AGENT</code></td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Custom AI Function</th><th><code>CLASSIFY_READMISSION_RISK</code></th></tr></thead><tbody></tbody></table></div>
 <p>If any are missing, go back to the relevant module and re-run the creation cell.</p></div>
 <div class="cell-md"><h3 id="step-3--full-end-to-end-scenario-test">Step 3: 🛠️ Full End-to-End Scenario Test</h3>
 <p>Open <strong>CoWork</strong> (AI &amp; ML → Cortex AI → CoWork → Cascade Clinical Intelligence) and ask:</p>
 <div class="callout-note"><em>&quot;Which patients have had readmissions within 30 days, and what do our clinical protocols say about reducing readmission risk for heart failure patients? Should we flag any care gaps?&quot;</em><br></div>
 <h4 id="what-to-verify">What to verify:</h4>
-<div class="table-wrap"><table><thead><tr><th>What Should Happen</th><th>Which Module Built It</th></tr></thead><tbody><tr><td>Agent queries ENCOUNTERS + PATIENTS for readmission data</td><td>Module 02 (Semantic View) + Module 03 (Agent)</td></tr><tr><td>Agent searches clinical notes for HF prevention protocol</td><td>Module 02 (Cortex Search) + Module 03 (Agent)</td></tr><tr><td>Agent synthesizes both into a clinical recommendation</td><td>Module 03 (Orchestration)</td></tr><tr><td>Response shows thinking steps + protocol citations</td><td>Module 04 (CoWork)</td></tr><tr><td>You can save the patient list as an artifact</td><td>Module 04 (Artifacts)</td></tr><tr><td>MCP connector available to create a Jira quality ticket</td><td>Module 05 (MCP)</td></tr></tbody></table></div></div>
+<div class="table-wrap"><table><thead><tr><th>What Should Happen</th><th>Which Module Built It</th></tr></thead><tbody><tr><td>Agent queries ENCOUNTERS + PATIENTS for readmission data</td><td>Module 02 (Semantic View) + Module 03 (Agent)</td></tr><tr><td>Agent searches clinical notes for HF prevention protocol</td><td>Module 02 (Cortex Search) + Module 03 (Agent)</td></tr><tr><td>Agent synthesizes both into a clinical recommendation</td><td>Module 03 (Orchestration)</td></tr><tr><td>Response shows thinking steps + protocol citations</td><td>Module 04 (CoWork)</td></tr><tr><td>You can save the patient list as an artifact</td><td>Module 04 (Artifacts)</td></tr></tbody></table></div></div>
 <div class="cell-code"><div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Collapse"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">7 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="cc-525314">Copy</button></div></div><pre id="cc-525314"><code class="lang-sql">-- Full end-to-end scenario test
 SELECT TRY_PARSE_JSON(
     SNOWFLAKE.CORTEX.DATA_AGENT_RUN(
@@ -2384,23 +2068,22 @@ SELECT TRY_PARSE_JSON(
     )
 ) AS resp;</code></pre></div></div>
 <div class="cell-md"><h3 id="step-4--cleanup">Step 4: 🧹 Cleanup</h3>
-<div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Expand"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">9 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="md-644005">Copy</button></div></div><pre id="md-644005"><code class="lang-sql">-- Suspend the warehouse (stops compute billing)
+<div class="code-block "><div class="code-header"><span class="code-lang">SQL</span><span class="code-preview"></span><div class="code-header-btns"><button class="toggle-btn" onclick="toggleCode(this)" title="Expand"><span class="toggle-icon">&#x25BC;</span><span class="toggle-label">8 lines</span></button><button class="copy-btn" onclick="copyCode(this)" data-target="md-916464">Copy</button></div></div><pre id="md-916464"><code class="lang-sql">-- Suspend the warehouse (stops compute billing)
 ALTER WAREHOUSE CASCADE_WH SUSPEND;
 
 -- Full removal (optional):
 DROP DATABASE IF EXISTS CASCADE_HOL;
 DROP WAREHOUSE IF EXISTS CASCADE_WH;
 DROP ROLE IF EXISTS CASCADE_ADMIN;
-DROP ROLE IF EXISTS CASCADE_COWORK_USER;
-DROP INTEGRATION IF EXISTS cascade_atlassian_integration;</code></pre></div>
+DROP ROLE IF EXISTS CASCADE_COWORK_USER;</code></pre></div>
 <p>Keep it running? If you plan to demo this, just suspend the warehouse. The database and agent cost nothing when idle.</p></div>
 <div class="cell-md"><hr>
 <h3 id="cascade-health-hol-complete">✅ Cascade Health HOL Complete!</h3>
 <h4 id="what-you-built-in-3-hours">What you built in ~3 hours:</h4>
-<div class="table-wrap"><table><thead><tr><th>Module</th><th>What You Built</th></tr></thead><tbody><tr><td>01</td><td>Gold-layer clinical analytics — 15 patients, 30 encounters, 25 procedures, 30 days of quality metrics</td></tr><tr><td>02</td><td>Semantic view (CASCADE_CLINICAL_SV) + Cortex Search service over 10 clinical notes</td></tr><tr><td>03</td><td>Cortex Agent (SQL + REST API), optional Agent Evaluations</td></tr><tr><td>04</td><td>CoWork deployment + CoWork-only role (CASCADE_COWORK_USER)</td></tr><tr><td>05</td><td>Atlassian MCP connector (Jira/Confluence)</td></tr><tr><td>06</td><td>AI Security — RBAC, guardrails, PHI redaction, credit budgets, audit trail</td></tr><tr><td>07</td><td>CoCo query optimization + CLASSIFY_READMISSION_RISK custom AI function</td></tr><tr><td>08</td><td>End-to-end validation</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Module</th><th>What You Built</th></tr></thead><tbody><tr><td>01</td><td>Gold-layer clinical analytics — 15 patients, 30 encounters, 25 procedures, 30 days of quality metrics</td></tr><tr><td>02</td><td>Semantic view (CASCADE_CLINICAL_SV) + Cortex Search service over 10 clinical notes</td></tr><tr><td>03</td><td>Cortex Agent (SQL + REST API), optional Agent Evaluations</td></tr><tr><td>04</td><td>CoWork deployment + CoWork-only role (CASCADE_COWORK_USER)</td></tr><tr><td>05</td><td>AI Security — RBAC, guardrails, PHI redaction, credit budgets, audit trail</td></tr><tr><td>07</td><td>CoCo query optimization + CLASSIFY_READMISSION_RISK custom AI function</td></tr><tr><td>08</td><td>End-to-end validation</td></tr></tbody></table></div>
 <hr>
 <h4 id="key-talking-points">Key Talking Points:</h4>
-<ul><li>&quot;In 3 hours, I built a production-ready clinical AI application that answers questions from structured patient data and unstructured protocols, takes action in enterprise systems, and is fully governed.&quot;</li><li>&quot;Same agent, three delivery channels: REST API for developers, CoWork for clinical staff, MCP for quality workflow automation.&quot;</li><li>&quot;Governance isn&#x27;t bolted on — RBAC, PHI masking, guardrails, credit budgets, and full audit trail from day one.&quot;</li><li>&quot;The semantic view ensures AI always uses the correct clinical definitions — readmission rate, LOS, risk thresholds — consistently across every channel.&quot; </li></ul></div>
+<ul><li>&quot;In 3 hours, I built a production-ready clinical AI application that answers questions from structured patient data and unstructured protocols, takes action in enterprise systems, and is fully governed.&quot;</li><li>&quot;Same agent, two delivery channels: REST API for developers, CoWork for clinical staff.&quot;</li><li>&quot;Governance isn&#x27;t bolted on — RBAC, PHI masking, guardrails, credit budgets, and full audit trail from day one.&quot;</li><li>&quot;The semantic view ensures AI always uses the correct clinical definitions — readmission rate, LOS, risk thresholds — consistently across every channel.&quot; </li></ul></div>
 </section>
 </div>
 <a href="#" id="back-top" title="Back to top">&#x2191;</a>
@@ -2432,6 +2115,15 @@ const observer = new IntersectionObserver((entries) => {
 modules.forEach(m => observer.observe(m));
 const backTop = document.getElementById('back-top');
 window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 400), { passive: true });
+
+
+function toggleCode(btn) {
+  const block = btn.closest('.code-block');
+  const isCollapsed = block.classList.toggle('collapsed');
+  const icon = btn.querySelector('.toggle-icon');
+  icon.innerHTML = isCollapsed ? '&#x25B6;' : '&#x25BC;';
+  btn.title = isCollapsed ? 'Expand' : 'Collapse';
+}
 
 
 function toggleCode(btn) {
