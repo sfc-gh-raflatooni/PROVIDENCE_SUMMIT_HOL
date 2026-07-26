@@ -229,6 +229,28 @@ pre code{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospac
 .ui-q{font-size:13px;color:#1e293b;font-style:italic;padding:5px 0;border-bottom:1px solid rgba(109,40,217,.1);}
 .ui-q:last-child{border-bottom:none;}
 .sql-section-label{display:flex;align-items:center;gap:8px;margin:24px 0 12px;padding:10px 18px;background:#dbeafe;border-left:4px solid #1d4ed8;border-radius:0 8px 8px 0;font-size:13.5px;font-weight:700;color:#1d4ed8;}
+
+/* ── Getting Started Banner ── */
+.gs-banner{background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 100%);padding:32px 72px 28px;border-bottom:3px solid #0ea5e9;}
+.gs-banner-inner{max-width:960px;}
+.gs-eyebrow{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:#7dd3fc;margin-bottom:8px;}
+.gs-title{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:6px;}
+.gs-sub{font-size:13.5px;color:#94a3b8;margin-bottom:20px;line-height:1.6;}
+.gs-steps{display:grid;grid-template-columns:auto 1fr;gap:0 16px;margin-bottom:22px;align-items:start;}
+.gs-step-num{width:26px;height:26px;border-radius:50%;background:#0ea5e9;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;margin-top:2px;}
+.gs-step-text{font-size:14px;color:#cbd5e1;line-height:1.6;padding-bottom:14px;}
+.gs-step-text strong{color:#fff;}
+.gs-step-text code{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:1px 6px;border-radius:4px;font-family:monospace;font-size:.85em;color:#7dd3fc;}
+.nb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;}
+.nb-download-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:9px 14px;text-decoration:none;color:#e2e8f0;font-size:12.5px;font-weight:600;transition:background .15s,border-color .15s;}
+.nb-download-btn:hover{background:rgba(14,165,233,.2);border-color:rgba(14,165,233,.5);color:#fff;}
+.nb-download-btn .nb-num{font-size:10px;font-weight:800;background:rgba(14,165,233,.3);color:#7dd3fc;padding:2px 7px;border-radius:10px;flex-shrink:0;}
+.nb-download-btn .nb-arrow{font-size:14px;color:#64748b;flex-shrink:0;}
+.nb-download-btn:hover .nb-arrow{color:#7dd3fc;}
+.gs-upload-note{margin-top:18px;background:rgba(14,165,233,.08);border:1px solid rgba(14,165,233,.2);border-radius:8px;padding:12px 16px;font-size:13px;color:#94a3b8;line-height:1.65;}
+.gs-upload-note strong{color:#7dd3fc;}
+@media(max-width:768px){.gs-banner{padding:24px 20px;}.nb-grid{grid-template-columns:1fr 1fr;}}
+
 </style>
 </head>
 <body>
